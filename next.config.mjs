@@ -1,6 +1,11 @@
-// next.config.mjs
-import { withIntlayer } from "next-intlayer/server";
+import { withIntlayer } from 'next-intlayer/server';
 
-const nextConfig = {};
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  transpilePackages: ['intlayer', '@intlayer/types'],
+  experimental: {
+    optimizePackageImports: ['intlayer', '@intlayer/types'],
+  },
+};
 
 export default withIntlayer(nextConfig);
