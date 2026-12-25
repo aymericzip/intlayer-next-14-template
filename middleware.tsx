@@ -1,5 +1,5 @@
-// `.tsx` on purpose: Vercel deploys a root `middleware.ts` on its own, next to
-// the container that already runs it (`Dockerfile.vercel`), and the build fails.
+// `.tsx` on purpose: some hosts deploy a root `middleware.ts` on its own, next
+// to the container that already runs it (`Dockerfile`).
 
 /** Next.js 14 runs the `middleware` file (Next.js 16 renamed it `proxy.ts`). */
 export { intlayerMiddleware as middleware } from 'next-intlayer/middleware';
