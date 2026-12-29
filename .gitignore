@@ -51,3 +51,6 @@ bun.lock
 !.yarn/releases
 !.yarn/versions
 .env*
+
+# Static export, see scripts/exportStaticSite.mjs
+dist-static
